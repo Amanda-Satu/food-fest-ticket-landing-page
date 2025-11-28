@@ -30,5 +30,6 @@ interactive layout.
    npm run dev
 
 ## Screenshot
- <img width="575" height="662" alt="image" src="https://github.com/user-attachments/assets/85d37735-4138-4da6-b76b-c0125d2b6fd3" />
+ <img width="575" height="662" alt="Screenshot 2025-11-26 205143" src="https://github.com/user-attachments/assets/b4aa661a-0388-49d7-ad69-fc58cc836610" />
+
 
